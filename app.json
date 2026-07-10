@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "housekeeping-app",
+    "slug": "housekeeping-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.michaelog.housekeepingapp",
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "scheme": "housekeeping",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router"],
+    "extra": {
+      "eas": {
+        "projectId": "b123499c-ff1e-4038-932f-6be86ed56f1d"
+      }
+    }
+  }
+}
